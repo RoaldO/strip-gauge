@@ -26,7 +26,7 @@ contacts you use.
   size is the largest that fits (5.0 mm).
 - **Steps above ~3 mm don't fit.** The magnets need the full 3.5 mm. Ferrules, screw
   terminals and Wago (6–11 mm) need a taller block.
-- **Public repo + Printables (2026-12-14).** Same layout as the other Printables models
+- **Public repo + Printables (2026-12-14, [model 1956816](https://www.printables.com/model/1956816)).** Same layout as the other Printables models
   (dso138mini-case, lcr-t4-case): `cad/`, tests, a `make printables` package with renders
   from the 3D viewer via headless Chrome. License CC BY-NC-SA 4.0.
 

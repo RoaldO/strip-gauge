@@ -8,7 +8,7 @@ parametric.
 
 > **Tracking:** [GitHub Issues](https://github.com/RoaldO/strip-gauge/issues)
 
-Printables: not uploaded yet.
+Printables: [model 1956816](https://www.printables.com/model/1956816)
 
 ![The DP bar on the stripper](docs/photos/wire-against-step.jpg)
 
